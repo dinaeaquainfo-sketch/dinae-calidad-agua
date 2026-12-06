@@ -2,6 +2,12 @@
  "red": 2025,
  "boletines": [
   {
+   "id": 19103787,
+   "fecha": "2026-11-02",
+   "calificacion": "APTA",
+   "tipo": "radiactividad"
+  },
+  {
    "id": 18082038,
    "fecha": "2026-04-27",
    "calificacion": "APTA",

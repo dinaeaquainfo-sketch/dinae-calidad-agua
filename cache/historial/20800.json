@@ -14,6 +14,18 @@
    "tipo": "control"
   },
   {
+   "id": 19106420,
+   "fecha": "2026-09-03",
+   "calificacion": "APTA",
+   "tipo": "control"
+  },
+  {
+   "id": 19105750,
+   "fecha": "2026-07-02",
+   "calificacion": "APTA",
+   "tipo": "control"
+  },
+  {
    "id": 18348084,
    "fecha": "2026-06-04",
    "calificacion": "APTA",
@@ -22,6 +34,12 @@
   {
    "id": 18130773,
    "fecha": "2026-05-07",
+   "calificacion": "APTA",
+   "tipo": "control"
+  },
+  {
+   "id": 19105700,
+   "fecha": "2026-04-09",
    "calificacion": "APTA",
    "tipo": "control"
   },
