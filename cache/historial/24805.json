@@ -2,6 +2,12 @@
  "red": 24805,
  "boletines": [
   {
+   "id": 19175787,
+   "fecha": "2026-12-10",
+   "calificacion": "APTA",
+   "tipo": "control"
+  },
+  {
    "id": 18978806,
    "fecha": "2026-10-07",
    "calificacion": "APTA",
